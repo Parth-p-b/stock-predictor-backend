@@ -3,8 +3,7 @@ uvicorn
 yfinance
 numpy
 scikit-learn
-tensorflow-cpu
+tensorflow==2.15.0
 pandas
 pydantic
 requests
-curl_cffi
